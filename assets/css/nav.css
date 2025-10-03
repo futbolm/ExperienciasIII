@@ -229,10 +229,11 @@ header a h3{
 }
 
 
+
 .flexIconMenuO i{
     font-size:21px;
     font-weight: 900;
-    color: var(--colorAzul);
+    color: black;
 }
 
 .flexIconMenuO:hover{

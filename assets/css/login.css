@@ -1,0 +1,135 @@
+*{
+    
+    padding: 0px;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+      font-family: Poppins, sans-serif;
+}
+body{
+    background-color: #e5fbfd;
+}
+section {
+  display: flex;
+  justify-content: center;  /* centra horizontal */
+  align-items: center;      /* centra vertical */
+  height: 100vh;            /* ocupa toda la pantalla */
+}
+
+.FormularioCentrar {
+  width: 400px; /* o el ancho que quieras */
+  padding: 0px 10px;
+}
+
+.ContenedorImgLogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+.ContenedorImgLogo img{
+    width: 80px;
+    height: 80px;
+}
+
+.ContenedorImgLogo p{
+    font-size: 30px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.ContenedorImgLogo p span{
+    color: #65d3ed;
+}
+.Formulario{
+    background-color: white;
+    padding: 20px ;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    margin: 20px 0px;
+}
+.Formulario h2{
+    text-align: center;
+}
+
+.FlexInputs{
+   display: flex;
+   align-items: center;
+   gap: 20px;
+   padding: 15px 0px;
+   flex-direction: column;
+   
+}
+.inputs{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px ;
+    position: relative;
+    align-items: center;
+}
+.inputs i{
+    font-size: 25px;
+}
+input{
+    border: none;
+    background-color: transparent;
+    width: 90%;
+    outline: none;
+    font-size: 15px;
+    padding: 10px;
+    border-bottom: 2px solid rgb(18, 117, 203);
+    
+}
+.btnLogin{
+    width: 100%;
+    border: none;
+    padding: 12px 0px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #087fb9;
+    color: white;
+    margin: 15px 0px;
+    transition: all ease .3s;
+}
+
+.OlvidasteContra{
+    text-align: center;
+}
+
+.btnLogin:hover {
+  background-color: #065f8a; /* un azul más oscuro */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* sombra bonita */
+  transform: translateY(-2px); /* efecto de levantarse */
+}
+
+@media (max-width:400px ) {
+ .FormularioCentrar {
+  width: 100%; /* o el ancho que quieras */ 
+}
+.ContenedorImgLogo img{
+    width: 60px;
+    height: 60px;
+}
+.ContenedorImgLogo p{
+ font-size: 27px;
+}
+.ContenedorImgLogo{
+    gap: none;
+}
+
+}
+
+@media (max-width:300px ) {
+ .ContenedorImgLogo p{
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+}

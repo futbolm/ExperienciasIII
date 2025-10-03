@@ -1,6 +1,6 @@
 .bg-colorFooter{
     background: linear-gradient(135deg, #74D4FF, #5BC0F8);
-    padding: 40px 0px;
+    padding: 60px 0px;
 }
 .ContenedorFooter{
     display: flex;
@@ -55,11 +55,15 @@
     width: 30px;
     height: 30px;
     border-radius: 50%;
-    background-color: #1ad3e7;
+    background-color: #0c98e8;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
+}
+
+.redes:hover{
+    background-color: rgb(8, 125, 242);
 }
 
 .footerContenido ul{
@@ -67,6 +71,13 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+.footerContenido ul li{
+    transition: all ease .3s;
+}
+.footerContenido ul li:hover{
+    color: #054aeb;
+    cursor: pointer;
 }
 
 .footerContenido ul li::before {
@@ -93,6 +104,11 @@
 
 .footerContenido address p a{
     color: black;
+    transition: all ease .3s;
+}
+
+.footerContenido address p a:hover{
+    color: rgb(2, 99, 246);
 }
 
 .footerContenido address{
