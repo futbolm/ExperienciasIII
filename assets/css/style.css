@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    text-decoration: none;
+}
+body{
+    font-family: Poppins, sans-serif
+}
+.w100{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 0px 10px ;
+}
+
+
+.flexContenedorSlaider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px;
+    
+}
+
+/**/
+  

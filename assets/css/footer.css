@@ -1,0 +1,111 @@
+.bg-colorFooter{
+    background: linear-gradient(135deg, #74D4FF, #5BC0F8);
+    padding: 40px 0px;
+}
+.ContenedorFooter{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.logo{
+   display: flex;
+   align-items: center;
+   padding-bottom: 15px;
+   
+}
+.logo img{
+    width: 50px;
+    height: 50px; 
+    object-fit: contain;
+    overflow: hidden;
+}
+.logo h2{
+    color: black;
+}
+
+.logo span{
+    color : white; 
+}
+
+.footerContenido{
+    width: 270px;
+}
+.footerContenido:nth-child(1){
+    width: 280px;
+}
+.footerContenido:nth-child(2){
+    width: 200px;
+}
+
+.footerContenido .parrafoFooter{
+    font-size: 14px;
+    text-align: justify;
+}
+
+.RedesSociales{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0px;
+}
+
+.redes{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #1ad3e7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.footerContenido ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footerContenido ul li::before {
+  content: "› "; /* el símbolo que quieras */
+  color: #054aeb; /* color del símbolo */
+  font-weight: bold;
+  margin-right: 4px; /* separación del texto */
+  font-size: 20px;
+}
+
+.footerContenido p::before {
+  content: "› "; /* el símbolo que quieras */
+  color: #054aeb; /* color del símbolo */
+  font-weight: bold;
+  margin-right: 4px; /* separación del texto */
+  font-size: 20px;
+}
+
+.footerContenido h3{
+    font-size: 20px;
+    font-size: 600;
+    padding-bottom: 15px;
+}
+
+.footerContenido address p a{
+    color: black;
+}
+
+.footerContenido address{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media (max-width:1000px ) {
+ .ContenedorFooter{
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 10px;
+ }
+
+}

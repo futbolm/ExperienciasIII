@@ -1,0 +1,156 @@
+
+    .bg-color{
+      background-color: #a5d1ea;
+    }
+    .swiper {
+      width: 100%;
+      height: 500px;
+      cursor: pointer;
+    }
+
+    .swiper-slide {
+      font-size: 18px;
+      background: linear-gradient(to right, #0072bb, #00aee0, #80dfff);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      
+    }
+
+    .ContenedorInfoSlaider{
+      width: 500px;
+      
+    }
+    .ContenedorImgSlaider{
+      height: 500px;
+    }
+    .ContenedorImgSlaider img{
+      width: 100%;
+      height: 100%;
+    }
+
+    .ContenedorInfoSlaider h2{
+      line-height: 1;
+      font-size: 40px;
+      font-weight: 900;
+      padding: 20px 0px;
+      color: white;
+    }
+   
+    .ContenedorInfoSlaider p{
+      font-size: 17px;
+      padding-bottom: 20px;
+      color: white;
+      line-height: 1.2;
+      font-weight: 200;
+      text-align: justify;
+    }
+
+    /*.ContenedorInfoSlaider button{
+      width: 80%;
+      padding: 15px 0px;
+      border: none;
+      background-color: #06c0ef;
+      color: white;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+    }*/
+.ContenedorInfoSlaider button {
+  width: 80%;
+  padding: 15px 0px;
+  border: none;
+  background-color: #00aee0;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+
+  /*
+  background-image: linear-gradient(to top, #0072bb 0%, #00aee0 100%);
+  background-size: 100% 0;
+  background-repeat: no-repeat;
+  background-position: bottom;
+  transition: background-size 0.4s ease;*/
+
+  /* Gradiente horizontal */
+  background-image: linear-gradient(to right, #0072bb 0%, #00aee0 100%);
+  background-size: 0% 100%; /* al inicio no se ve */
+  background-repeat: no-repeat;
+  background-position: left;
+  transition: background-size 0.8s ease;
+}
+
+
+.ContenedorInfoSlaider button:hover {
+  background-size: 100% 100%; /* Hace que el gradiente cubra todo al hacer hover */
+}
+
+
+@media (max-width:1080px ) {
+  .ContenedorInfoSlaider{
+    width: 470px;
+  }
+ .ContenedorInfoSlaider h2{
+  font-size: 35px;
+ }
+}
+
+@media (max-width:1000px ) {
+ .ContenedorInfoSlaider{
+    width: 470px;
+  }
+
+  .ContenedorImgSlaider{
+    width: 500px;
+  }
+}
+
+
+
+@media (max-width:860px ) {
+ .FlexContenedorDatosIconos{
+  justify-content: center;
+ }
+}
+
+@media (max-width:800px ) {
+ .flexContenedorSlaider{
+  flex-direction: column;
+ }
+ .ContenedorImgSlaider{
+  display: none;
+ }
+
+ .ContenedorInfoSlaider{
+  width: 95%;
+ }
+ .ContenedorInfoSlaider button{
+  width: 100%;
+ }
+ .ContenedorInfoSlaider h2{
+  font-size: 40px;
+ }
+}
+@media (max-width: 700px) {
+ .ContenedorInfoSlaider h2{
+  font-size: 30px;
+ }
+}
+@media (max-width: 600px) {
+ .ContenedorInfoSlaider h2{
+  font-size: 30px;
+ }
+}
+
+

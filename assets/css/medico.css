@@ -1,0 +1,71 @@
+.separacionMedico{
+    margin: 50px 0px;
+}
+.TitleMedio{
+    font-size: 40px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.ParrafoMedico{
+    text-align: center;
+    font-size: 18px;
+
+}
+.FlexContenedorMedicos{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px 0px;
+}
+.Medico{
+    text-align: center;
+    
+    border: 3px solid #dff6fc;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 12px rgba(223, 246, 252, 0.8); /* mismo color que el borde */
+    width: 300px;
+    overflow: hidden;
+    height: auto;
+   /*background: linear-gradient(to bottom, #ffffff, #f0fbff);*/
+   background: linear-gradient(135deg, #e0f7fc, #f6fcfe, #ffffff);
+
+    cursor: pointer;
+    
+}
+
+.Medico h3{
+    padding: 15px 0px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.ConentenedorImgMedico{
+    width: 100%;
+}
+
+.ConentenedorImgMedico img{
+    width: 100%;
+    height: 100%;
+      transition: transform 0.4s ease-in-out; /* transición suave */
+}
+
+.Medico:hover .ConentenedorImgMedico img{
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 370px) {
+ .TitleMedio{
+    font-size: 30px;
+    line-height: 1.1;
+    padding-bottom: 5px;
+ }
+
+ .ParrafoMedico{
+    font-size: 16px;
+    line-height: 1.2;
+ }
+}

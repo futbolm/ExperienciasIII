@@ -1,0 +1,91 @@
+/*.bg-colorLogos{
+    background-color: #05beeb;
+    color: white;
+    padding: 40px 0px;
+}
+
+.FlexContenedorDatosIconos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.FlexIcono{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.2;
+}
+
+.InforDato .cantidad{
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.InforDato .ocupacion{
+    font-size: 18px;
+    text-align: center;
+    font-weight: 400;
+}
+
+
+
+.ContenedorImgIcono i{
+    font-size: 70px;
+    font-weight: 600;
+}*/
+
+.bg-colorLogos{
+    background-color: #05beeb;
+    color: white;
+    padding: 40px 0px;
+    overflow: hidden; /* Ocultamos lo que se desborda */
+}
+
+.slider {
+    display: flex;
+    width: max-content;
+    animation: scroll 15s linear infinite; /* animación infinita */
+}
+
+.FlexContenedorDatosIconos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: nowrap; /* 🔹 Importante: que no salte de línea */
+    padding-left: 50px;
+}
+
+.FlexIcono{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.2;
+}
+
+.InforDato .cantidad{
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.InforDato .ocupacion{
+    font-size: 18px;
+    text-align: center;
+    font-weight: 400;
+}
+
+.ContenedorImgIcono i{
+    font-size: 70px;
+    font-weight: 600;
+}
+
+/* Animación de desplazamiento infinito */
+@keyframes scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,99 @@
+.separacionTestimonio{
+    margin: 80px 0px;
+}
+.TitleTestimonio{
+    font-size: 40px;
+    font-weight: 700;
+    
+}
+.FlexContenedorTitleArrows{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.FlexArrows{
+    display: flex;
+
+    align-items: center;
+    gap: 10px;
+}
+
+.FlexArrows .Arrows{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color:  #9ec9ee;
+    color: #dff6fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease .3s;
+    cursor: pointer;
+}
+
+.FlexArrows .Arrows:hover{
+    background-color: rgb(64, 144, 241);
+    color: white;
+}
+
+.FLexTestimonios{
+     display: flex;
+  gap: 30px;
+  overflow-x: auto;        /* scroll horizontal */
+  scroll-behavior: smooth; /* movimiento suave */
+
+  align-items: center;
+  
+  /* Ocultar barra de scroll */
+  scrollbar-width: none; /* Firefox */
+  margin: 50px 0px;
+}
+
+.Testimonios{
+    flex: 0 0 320px; /* No se encoge, no crece, ancho fijo */
+    width: 300px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 3px solid #dff6fc;
+    box-shadow: 0 4px 12px rgba(223, 246, 252, 0.8); /* mismo color que el borde */
+}
+.FLexTestimonios::-webkit-scrollbar {
+    display: none; /* Chrome, Edge y Safari */
+}
+.Testimonios .Arrow{
+    color: orange;
+}
+
+.Testimonios .ParrafoTestimonio{
+    padding: 15px 0px;
+    line-height: 1.4;
+    font-size: 15px;
+    color: #777879;
+}
+
+.FlexConenedorImgTestimonio{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.FlexConenedorImgTestimonio img{
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 50%;
+    
+}
+
+.DatosTestimonio{
+    line-height: 1.2;
+}
+
+@media (max-width:370px ) {
+ .TitleTestimonio{
+    font-size: 30px;
+ }
+}
